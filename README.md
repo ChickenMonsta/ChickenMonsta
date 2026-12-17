@@ -3,11 +3,6 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=false&text=ChickenMonsta&textBg=false&fontSize=100&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&desc=I+Love+Exploring+Stuff&descSize=20&descAlign=50&descAlignY=66" />
 </div>
 
-<div align="center">
-  <pre>(っ◔◡◔)っ ♥ ChickenMonsta ♥</pre>
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&duration=2500&pause=1400&color=7EE787&center=true&vCenter=true&width=650&lines=Software+Engineering+%26+Security+Engineer;I+Love+Security+%3A%3E;Building+with+Next.js%2C+Firebase+%26+Rust;Crafting+Web+Apps%2C+Games+%26+2D+Assets" alt="Typing SVG" />
-</div>
-
 <br />
 
 <!-- SOCIALS & PROFILE VIEWS -->
