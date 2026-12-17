@@ -85,13 +85,6 @@
     <img src="https://img.shields.io/badge/Google_API_Client-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google API Client" />
   </p>
 
-<!-- SUPPORT -->
-<div align="center">
-  <h3><samp>🍵 Support Me</samp></h3>
-  <a href="https://trakteer.id/AyaRel/tip" target="_blank">
-    <img src="trakteer-button.svg" width="240" alt="Support on Trakteer" />
-  </a>
-</div>
   <p><samp><b>Database, Cloud &amp; Dev Tools</b></samp></p>
   <p>
     <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
@@ -99,3 +92,11 @@
     <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
     <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
     <img src="
+
+<!-- SUPPORT -->
+<div align="center">
+  <h3><samp>🍵 Support Me</samp></h3>
+  <a href="https://trakteer.id/AyaRel/tip" target="_blank">
+    <img src="trakteer-button.svg" width="240" alt="Support on Trakteer" />
+  </a>
+</div>
