@@ -1,6 +1,6 @@
 <!-- HEADER BANNER -->
 <div align="center">
-  <img width="100%" src="(https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=false&text=ChickenMonsta&textBg=false&fontSize=100&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=I+Love+Exploring+Stuff&descSize=20&descAlign=50&descAlignY=67)" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=false&text=ChickenMonsta&textBg=false&fontSize=100&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&desc=I+Love+Exploring+Stuff&descSize=20&descAlign=50&descAlignY=66" />
 </div>
 
 <div align="center">
